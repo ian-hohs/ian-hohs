@@ -8,11 +8,11 @@ the codebase changeable as it grows.
 
 ## What I'm currently working on
 
-- 🛠️ Setting up a real development environment on Windows with WSL + Ubuntu
-- 📂 Getting comfortable in the Linux command line — navigation, file ops, pipes, redirection
-- 🌿 Learning Git and GitHub: branching, merging, conflict resolution, pull requests
-- 🎨 Writing HTML with Emmet, configuring VS Code as a power tool
-- 🧠 Drilling fundamentals so they become second nature
+-  Setting up a real development environment on Windows with WSL + Ubuntu
+-  Getting comfortable in the Linux command line — navigation, file ops, pipes, redirection
+-  Learning Git and GitHub: branching, merging, conflict resolution, pull requests
+-  Writing HTML with Emmet, configuring VS Code as a power tool
+-  Drilling fundamentals so they become second nature
 
 ## Tools in my belt so far
 
